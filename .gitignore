@@ -1,0 +1,12 @@
+/Temp/
+/Backup/
+/.gradle/
+/.kotlin/
+/.idea/
+/local.properties/
+**/build/
+*.iml
+
+/dist/
+
+/app/src/main/res/raw/ytdlp
